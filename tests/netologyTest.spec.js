@@ -11,7 +11,7 @@ test("Succesfull authorization", async ({page}) => {
 
   const expected1 = page.getByText("Моё обучение");
   const expected2 = page
-    .locator('[data-testid="advanced-iframe"]')
+    .locator("[data-testid='advanced-iframe']")
     .contentFrame()
     .getByText("SmartCaptcha");
   try {
